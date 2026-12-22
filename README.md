@@ -12,6 +12,8 @@ With eight codes, **one network needs two changes and the other needs one**. The
 
 [Read the three-page note](https://github.com/KamHiggs/price-of-forgetting/blob/v0.2.0/docs/graph-note.pdf) · [Inspect the Lean proofs](https://github.com/KamHiggs/price-of-forgetting/tree/v0.2.0/proof) · [Reproduce v0.2.0](https://github.com/KamHiggs/price-of-forgetting/blob/v0.2.0/docs/REPRODUCE.md)
 
+[Cite the software on Zenodo · DOI 10.5281/zenodo.25538947](https://doi.org/10.5281/zenodo.25538947)
+
 ## Three experiments you can run offline
 
 | Question | Experiment |

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="24" viewBox="0 0 220 24" role="img" aria-label="ORCID 0009-0008-4644-6274">
+<title>Kamden Higgs on ORCID</title>
+<rect width="220" height="24" rx="5" fill="#21160d"/>
+<path fill="#f7cc78" d="M5 0h55v24H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z"/>
+<g text-anchor="middle" font-family="Verdana,DejaVu Sans,sans-serif" font-size="12"><text x="30" y="16.5" fill="#21160d" font-weight="bold">ORCID</text><text x="140" y="16.5" textLength="142" lengthAdjust="spacingAndGlyphs" fill="#fff1d9">0009-0008-4644-6274</text></g>
+</svg>

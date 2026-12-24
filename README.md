@@ -24,6 +24,8 @@ Of 24,918 tickets, 5,633 had enough usable history for our replay. On **70 of th
 
 ## Research you can challenge
 
+[The Price of a Peak](https://github.com/KamHiggs/price-of-a-peak) asks what one follow-up is worth. For one exact whole-unit schedule, finding a rolling peak and its first timestamp takes **100 fixed reports or at most 51 with one follow-up**. Allow half units and both need 100. A separate replay tied first fit in all 925 settings. [Try the six-window challenge](https://www.higgsaillc.com/peak-lab/) · [Lean proofs](https://github.com/KamHiggs/price-of-a-peak/tree/v0.1.0/proof) · [Software DOI](https://doi.org/10.5281/zenodo.25609398)
+
 [The Price of Forgetting](https://github.com/KamHiggs/price-of-forgetting) asks how many old answers an upgrade has to break. Two networks each gain 140 connections. One needs two changes. The other needs one. [Three-page note](https://github.com/KamHiggs/price-of-forgetting/blob/v0.2.0/docs/graph-note.pdf) · [Lean proofs](https://github.com/KamHiggs/price-of-forgetting/tree/v0.2.0/proof) · [Reproduce](https://github.com/KamHiggs/price-of-forgetting/blob/v0.2.0/docs/REPRODUCE.md) · [Software DOI](https://doi.org/10.5281/zenodo.25538947)
 
 <details>
